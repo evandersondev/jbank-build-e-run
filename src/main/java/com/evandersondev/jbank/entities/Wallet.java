@@ -9,6 +9,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import jakarta.persistence.Version;
 import lombok.Data;
 
 @Data
@@ -32,5 +33,8 @@ public class Wallet {
 
     @Column(name = "balance")
     private BigDecimal balance;
+
+    @Version
+    private Long version;
 
 }

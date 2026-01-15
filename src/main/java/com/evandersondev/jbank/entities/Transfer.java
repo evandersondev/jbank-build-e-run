@@ -29,7 +29,7 @@ public class Transfer {
     private Wallet receiver;
 
     @ManyToOne
-    @JoinColumn(name = "wallet_senderr_id")
+    @JoinColumn(name = "wallet_sender_id")
     private Wallet sender;
 
     @Column(name = "transfer_value")

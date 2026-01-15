@@ -1,1 +1,37 @@
-GET http://localhost:8080
+### Create Wallet
+
+POST http://localhost:8080/wallets
+Content-Type: application/json
+
+{
+    "cpf": "898.686.083-09",
+    "email": "renan.luan.moreira@queirozgalvao.com",
+    "name": "Renan Luan Moreira"
+}
+
+### Delete Wallet
+
+DELETE http://localhost:8080/wallets/2941ac6e-06ee-4d2f-87a0-90c15f8324c1
+
+### Deposit Money
+
+POST http://localhost:8080/wallets/508e0482-d77f-4566-be79-4b0eb4336a9a/deposits
+Content-Type: application/json
+
+{
+    "value": "100.00"
+}
+
+### Transfer Money
+
+POST http://localhost:8080/transfers
+Content-Type: application/json
+
+{
+    "sender": "508e0482-d77f-4566-be79-4b0eb4336a9a",
+    "receiver": "d4497460-e144-4354-a31d-8b584ca6c18d",
+    "value": 23
+}
+
+### Get Statements
+GET http://localhost:8080/wallets/508e0482-d77f-4566-be79-4b0eb4336a9a/statements
